@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Mr. Faife</title>
+  <rect width="64" height="64" rx="14" fill="#1d1b1a"/>
+  <circle cx="44" cy="38" r="13" fill="#ff5c3a"/>
+  <g fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round">
+    <path d="M17 18C27 14 40 12 52 12"/>
+    <path d="M34 15C30 28 25 40 20 53"/>
+    <path d="M20 35C27 32.5 34 31 41 30"/>
+  </g>
+</svg>

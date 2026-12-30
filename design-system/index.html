@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Design system | Mr. Faife</title>
+<meta name="description" content="The colours, type, spacing, buttons, cards and motion behind the Mr. Faife website, shown as working components for the people who maintain it.">
+<link rel="canonical" href="https://restaurantemrfaife.com/design-system/">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#1d1b1a">
+<link rel="preload" href="../assets/marcellus-latin-400-normal-D3-Blw1c.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/figtree-latin-wght-normal-BotCrtXF.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mr. Faife">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Design system | Mr. Faife">
+<meta property="og:description" content="The colours, type, spacing, buttons, cards and motion behind the Mr. Faife website, shown as working components for the people who maintain it.">
+<meta property="og:url" content="https://restaurantemrfaife.com/design-system/">
+<meta property="og:image" content="https://restaurantemrfaife.com/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A red plate of grilled meat with rice, beans and greens, beside the words Grills &amp; Tapas and the Mr. Faife signature.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Design system | Mr. Faife">
+<meta name="twitter:description" content="The colours, type, spacing, buttons, cards and motion behind the Mr. Faife website, shown as working components for the people who maintain it.">
+<meta name="twitter:image" content="https://restaurantemrfaife.com/og.jpg">
+<meta name="twitter:image:alt" content="A red plate of grilled meat with rice, beans and greens, beside the words Grills &amp; Tapas and the Mr. Faife signature.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<script src="../theme.js" ></script>
+  <script type="module" crossorigin src="../assets/main-Gp4VNISu.js"></script>
+  <link rel="stylesheet" crossorigin href="../assets/main-qoHZLs-y.css">
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Skip to the main content</a>
+<header class="site-header is-solid" data-header>
+  <div class="site-header__inner">
+    <a class="site-header__logo" href="../" aria-label="Mr. Faife, home page"><span class="logo" aria-hidden="true"></span></a>
+    <button class="nav-toggle js-only" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Open the navigation" data-close-label="Close the navigation"></button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul class="site-nav__list">
+        <li><a class="site-nav__link" href="../menu/">Menu</a></li>
+        <li><a class="site-nav__link" href="../#offers">Offers</a></li>
+        <li><a class="site-nav__link" href="../#kitchen">Kitchen</a></li>
+        <li><a class="site-nav__link" href="../#visit">Visit</a></li>
+      </ul>
+    </nav>
+    <div class="site-header__tools">
+    <div class="lang-switch" data-lang-switch role="group" aria-label="Language">
+      <ul class="lang-switch__list">
+        <li><a class="lang-switch__link" href="../pt/" hreflang="pt" lang="pt" aria-label="PT, Português">PT</a></li>
+        <li><a class="lang-switch__link" href="./" hreflang="en" lang="en" aria-label="EN, English" aria-current="true">EN</a></li>
+      </ul>
+    </div>
+    <button class="theme-toggle js-only" type="button" data-theme-toggle aria-label="Switch to dark mode" data-label-dark="Switch to dark mode" data-label-light="Switch to light mode"><span class="theme-toggle__icon" aria-hidden="true"></span></button>
+    </div>
+    <a class="btn btn--primary site-header__cta" href="../#reserve">Reserve a table</a>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="section ds-intro">
+  <div class="container">
+    <h1>Design system</h1>
+    <p class="lede">The parts this website is built from, for whoever looks after it next. Copy the class names, and use the tokens instead of new values.</p>
+    <nav aria-label="On this page"><ul class="chips">
+      <li><a class="chip" href="#ds-colour">Colour</a></li>
+      <li><a class="chip" href="#ds-type">Type</a></li>
+      <li><a class="chip" href="#ds-space">Space and shape</a></li>
+      <li><a class="chip" href="#ds-buttons">Buttons</a></li>
+      <li><a class="chip" href="#ds-cards">Cards</a></li>
+      <li><a class="chip" href="#ds-prices">Price list</a></li>
+      <li><a class="chip" href="#ds-form">Form</a></li>
+      <li><a class="chip" href="#ds-parts">Chips, status and logo</a></li>
+      <li><a class="chip" href="#ds-motion">Motion</a></li>
+    </ul></nav>
+  </div>
+</div>
+
+<section class="section ds-section" id="ds-colour" aria-labelledby="ds-colour-title">
+  <div class="container">
+    <div class="section-head">
+  <h2 class="section-head__title" id="ds-colour-title">Colour</h2>
+  <p class="section-head__lede">Four quiet colours, and six taken from the plates the food is served on.</p>
+</div>
+    <ul class="ds-swatches">
+  <li class="ds-swatch" style="--swatch:#1d1b1a;--on-swatch:#ffffff">
+    <div class="ds-swatch__field"><span class="ds-swatch__name">--char</span><span>#1d1b1a</span></div>
+    <p class="ds-note">Text, the header, the kitchen section and the footer. Text on it: 17.15 to 1.</p>
+  </li>
+  <li class="ds-swatch" style="--swatch:#e4e3e1;--on-swatch:#1d1b1a">
+    <div class="ds-swatch__field"><span class="ds-swatch__name">--stone</span><span>#e4e3e1</span></div>
+    <p class="ds-note">The page. It is the colour of the restaurant’s plaster wall. Text on it: 13.37 to 1.</p>
+  </li>
+  <li class="ds-swatch" style="--swatch:#ffffff;--on-swatch:#1d1b1a">
+    <div class="ds-swatch__field"><span class="ds-swatch__name">--white</span><span>#ffffff</span></div>
+    <p class="ds-note">Form fields, and text on dark colours. Text on it: 17.15 to 1.</p>
+  </li>
+  <li class="ds-swatch" style="--swatch:#ff5c3a;--on-swatch:#1d1b1a">
+    <div class="ds-swatch__field"><span class="ds-swatch__name">--ember</span><span>#ff5c3a</span></div>
+    <p class="ds-note">The dot in the logo and the main button. Never text on a light page. Text on it: 5.59 to 1.</p>
+  </li>
+    </ul>
+    <h3 class="ds-sub">One field for each part of the menu</h3>
+    <ul class="ds-swatches ds-swatches--six">
+  <li class="ds-swatch" style="--swatch:#57301b;--on-swatch:#ffffff">
+    <div class="ds-swatch__field"><span class="ds-swatch__name">Tapas</span><span>#57301b</span></div>
+    <p class="ds-note"><code>--field-tapas</code>.  Text on it: 11.38 to 1.</p>
+  </li>
+  <li class="ds-swatch" style="--swatch:#3b3f38;--on-swatch:#ffffff">
+    <div class="ds-swatch__field"><span class="ds-swatch__name">Pasta and pizza</span><span>#3b3f38</span></div>
+    <p class="ds-note"><code>--field-pasta-pizza</code>.  Text on it: 10.74 to 1.</p>
+  </li>
+  <li class="ds-swatch" style="--swatch:#7a0f16;--on-swatch:#ffffff">
+    <div class="ds-swatch__field"><span class="ds-swatch__name">Meat</span><span>#7a0f16</span></div>
+    <p class="ds-note"><code>--field-meat</code>.  Text on it: 11.00 to 1.</p>
+  </li>
+  <li class="ds-swatch" style="--swatch:#0c4a5b;--on-swatch:#ffffff">
+    <div class="ds-swatch__field"><span class="ds-swatch__name">Seafood</span><span>#0c4a5b</span></div>
+    <p class="ds-note"><code>--field-seafood</code>.  Text on it: 9.78 to 1.</p>
+  </li>
+  <li class="ds-swatch" style="--swatch:#4a2a35;--on-swatch:#ffffff">
+    <div class="ds-swatch__field"><span class="ds-swatch__name">Desserts</span><span>#4a2a35</span></div>
+    <p class="ds-note"><code>--field-desserts</code>.  Text on it: 12.54 to 1.</p>
+  </li>
+  <li class="ds-swatch" style="--swatch:#a34400;--on-swatch:#ffffff">
+    <div class="ds-swatch__field"><span class="ds-swatch__name">Bar</span><span>#a34400</span></div>
+    <p class="ds-note"><code>--field-bar</code>.  Text on it: 6.20 to 1.</p>
+  </li>
+    </ul>
+    <h3 class="ds-sub">Contrast of every pair in use</h3>
+    <table class="ds-table">
+      <thead><tr><th scope="col">Pair</th><th scope="col">Looks like</th><th scope="col">Contrast</th><th scope="col">Needs</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Text on stone</th><td><span class="ds-pair" style="--swatch:#e4e3e1;--on-swatch:rgb(29 27 26 / 1)">Picanha</span></td><td>13.37 to 1</td><td>4.5 to 1</td></tr>
+        <tr><th scope="row">Quiet text on stone</th><td><span class="ds-pair" style="--swatch:#e4e3e1;--on-swatch:rgb(85 80 76 / 1)">Picanha</span></td><td>6.20 to 1</td><td>4.5 to 1</td></tr>
+        <tr><th scope="row">Quiet text on white</th><td><span class="ds-pair" style="--swatch:#ffffff;--on-swatch:rgb(85 80 76 / 1)">Picanha</span></td><td>7.96 to 1</td><td>4.5 to 1</td></tr>
+        <tr><th scope="row">Error on stone</th><td><span class="ds-pair" style="--swatch:#e4e3e1;--on-swatch:rgb(163 20 29 / 1)">Picanha</span></td><td>6.12 to 1</td><td>4.5 to 1</td></tr>
+        <tr><th scope="row">Error on white</th><td><span class="ds-pair" style="--swatch:#ffffff;--on-swatch:rgb(163 20 29 / 1)">Picanha</span></td><td>7.85 to 1</td><td>4.5 to 1</td></tr>
+        <tr><th scope="row">Text on char</th><td><span class="ds-pair" style="--swatch:#1d1b1a;--on-swatch:rgb(255 255 255 / 1)">Picanha</span></td><td>17.15 to 1</td><td>4.5 to 1</td></tr>
+        <tr><th scope="row">Quiet text on char</th><td><span class="ds-pair" style="--swatch:#1d1b1a;--on-swatch:rgb(207 202 198 / 1)">Picanha</span></td><td>10.55 to 1</td><td>4.5 to 1</td></tr>
+        <tr><th scope="row">Main button</th><td><span class="ds-pair" style="--swatch:#ff5c3a;--on-swatch:rgb(29 27 26 / 1)">Picanha</span></td><td>5.59 to 1</td><td>4.5 to 1</td></tr>
+        <tr><th scope="row">Main button, pointer over it</th><td><span class="ds-pair" style="--swatch:#ff7a5c;--on-swatch:rgb(29 27 26 / 1)">Picanha</span></td><td>6.69 to 1</td><td>4.5 to 1</td></tr>
+        <tr><th scope="row">Main button, pressed</th><td><span class="ds-pair" style="--swatch:#f24d2b;--on-swatch:rgb(29 27 26 / 1)">Picanha</span></td><td>4.79 to 1</td><td>4.5 to 1</td></tr>
+        <tr><th scope="row">Quiet text on the bar field</th><td><span class="ds-pair" style="--swatch:#a34400;--on-swatch:rgb(255 255 255 / 0.86)">Picanha</span></td><td>5.02 to 1</td><td>4.5 to 1</td></tr>
+        <tr><th scope="row">Field border on white</th><td><span class="ds-pair ds-pair--box" style="--swatch:#ffffff;--on-swatch:rgb(122 116 111 / 1)"></span></td><td>4.61 to 1</td><td>3 to 1</td></tr>
+        <tr><th scope="row">Field border on stone</th><td><span class="ds-pair ds-pair--box" style="--swatch:#e4e3e1;--on-swatch:rgb(122 116 111 / 1)"></span></td><td>3.59 to 1</td><td>3 to 1</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section section--white ds-section" id="ds-type" aria-labelledby="ds-type-title">
+  <div class="container">
+    <div class="section-head">
+  <h2 class="section-head__title" id="ds-type-title">Type</h2>
+  <p class="section-head__lede">Marcellus for names and headlines, Figtree for everything you read or press.</p>
+</div>
+    <ul class="ds-type">
+      <li><p class="ds-type__sample ds-type__sample--hero">Grills &amp; Tapas.</p><p class="ds-note"><code>--type-hero</code>. Marcellus. Fills the container on one line, 0.86 leading, −3.5% tracking. Home page only.</p></li>
+      <li><p class="ds-type__sample ds-type__sample--display">Seafood</p><p class="ds-note"><code>--type-display</code>. Marcellus, 48 to 104px, 0.96 leading, −3% tracking. Names in the film and the chef’s words.</p></li>
+      <li><p class="ds-type__sample ds-type__sample--h1">Pasta and pizza</p><p class="ds-note"><code>--type-h1</code>. Marcellus, 44 to 80px, leading 1, −2.6% tracking. Page titles.</p></li>
+      <li><p class="ds-type__sample ds-type__sample--h2">First time here? Start with these</p><p class="ds-note"><code>--type-h2</code>. Marcellus, 34 to 56px, 1.06 leading, −2% tracking. Section titles.</p></li>
+      <li><p class="ds-type__sample ds-type__sample--h3">Bruschetas de Polvo</p><p class="ds-note"><code>--type-h3</code>. Marcellus, 22 to 26px, 1.2 leading. Dish names and card titles.</p></li>
+      <li><p class="ds-type__sample ds-type__sample--lede">Picanha and prawns cooked over fire, with small plates to share while you wait.</p><p class="ds-note"><code>--type-lede</code>. Figtree 400, 18 to 21px, 1.45 leading. Introductions.</p></li>
+      <li><p class="ds-type__sample ds-type__sample--body">Order a pizza on Wednesday and we bring you a second one, the same, at no charge.</p><p class="ds-note"><code>--type-body</code>. Figtree 400, 17px, 1.6 leading, at most 60 characters a line.</p></li>
+      <li><p class="ds-type__sample ds-type__sample--small">3 toasts with octopus, red onion, oregano and cream cheese.</p><p class="ds-note"><code>--type-small</code>. Figtree 400, 15px, 1.5 leading, +0.5% tracking. Descriptions, hints and errors.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section ds-section" id="ds-space" aria-labelledby="ds-space-title">
+  <div class="container">
+    <div class="section-head">
+  <h2 class="section-head__title" id="ds-space-title">Space and shape</h2>
+  <p class="section-head__lede">Cards have no borders and no shadows. Space is what separates them.</p>
+</div>
+    <dl class="ds-spaces">
+      <div style="--size:var(--space-1)"><dt><code>--space-1</code></dt><dd><span class="ds-bar"></span>4px</dd></div>
+      <div style="--size:var(--space-2)"><dt><code>--space-2</code></dt><dd><span class="ds-bar"></span>8px</dd></div>
+      <div style="--size:var(--space-3)"><dt><code>--space-3</code></dt><dd><span class="ds-bar"></span>12px</dd></div>
+      <div style="--size:var(--space-4)"><dt><code>--space-4</code></dt><dd><span class="ds-bar"></span>16px</dd></div>
+      <div style="--size:var(--space-5)"><dt><code>--space-5</code></dt><dd><span class="ds-bar"></span>24px</dd></div>
+      <div style="--size:var(--space-6)"><dt><code>--space-6</code></dt><dd><span class="ds-bar"></span>32px</dd></div>
+      <div style="--size:var(--space-7)"><dt><code>--space-7</code></dt><dd><span class="ds-bar"></span>48px</dd></div>
+      <div style="--size:var(--space-8)"><dt><code>--space-8</code></dt><dd><span class="ds-bar"></span>64px</dd></div>
+      <div style="--size:var(--space-9)"><dt><code>--space-9</code></dt><dd><span class="ds-bar"></span>96px</dd></div>
+      <div style="--size:var(--space-head)"><dt><code>--space-head</code></dt><dd><span class="ds-bar"></span>32 to 60px</dd></div>
+      <div style="--size:var(--space-section)"><dt><code>--space-section</code></dt><dd><span class="ds-bar"></span>72 to 144px</dd></div>
+    </dl>
+    <ul class="ds-shapes">
+      <li><span class="ds-shape ds-shape--square"></span><p class="ds-note">Square corners for photographs and fields of colour.</p></li>
+      <li><span class="ds-shape ds-shape--input"></span><p class="ds-note"><code>--radius-input</code>, 8px, for boxes you type in.</p></li>
+      <li><span class="ds-shape ds-shape--pill"></span><p class="ds-note"><code>--radius-pill</code> for anything you press.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section section--white ds-section" id="ds-buttons" aria-labelledby="ds-buttons-title">
+  <div class="container">
+    <div class="section-head">
+  <h2 class="section-head__title" id="ds-buttons-title">Buttons</h2>
+  <p class="section-head__lede">A label says what happens next. One main button in view at a time.</p>
+</div>
+    
+    <div class="ds-buttons surface-white">
+      <div class="ds-buttons__row">
+        <p class="ds-note"><code>.btn--primary</code></p>
+        <div class="ds-buttons__cell"><button class="btn btn--primary" type="button">Reserve a table</button><p class="ds-note">As it is</p></div>
+        <div class="ds-buttons__cell"><button class="btn btn--primary ds-hover" type="button">Reserve a table</button><p class="ds-note">Pointer over it</p></div>
+        <div class="ds-buttons__cell"><button class="btn btn--primary ds-press" type="button">Reserve a table</button><p class="ds-note">Pressed</p></div>
+        <div class="ds-buttons__cell"><button class="btn btn--primary ds-focus" type="button">Reserve a table</button><p class="ds-note">Keyboard focus</p></div>
+        <div class="ds-buttons__cell"><button class="btn btn--primary" type="button" disabled>Reserve a table</button><p class="ds-note">Not available</p></div>
+      </div>
+      <div class="ds-buttons__row">
+        <p class="ds-note"><code>.btn--ghost</code></p>
+        <div class="ds-buttons__cell"><button class="btn btn--ghost" type="button">See the menu</button><p class="ds-note">As it is</p></div>
+        <div class="ds-buttons__cell"><button class="btn btn--ghost ds-hover" type="button">See the menu</button><p class="ds-note">Pointer over it</p></div>
+        <div class="ds-buttons__cell"><button class="btn btn--ghost ds-press" type="button">See the menu</button><p class="ds-note">Pressed</p></div>
+        <div class="ds-buttons__cell"><button class="btn btn--ghost ds-focus" type="button">See the menu</button><p class="ds-note">Keyboard focus</p></div>
+        <div class="ds-buttons__cell"><button class="btn btn--ghost" type="button" disabled>See the menu</button><p class="ds-note">Not available</p></div>
+      </div>
+      <div class="ds-buttons__row">
+        <p class="ds-note"><code>.btn--quiet</code></p>
+        <div class="ds-buttons__cell"><button class="btn btn--quiet" type="button">Clear the search</button><p class="ds-note">As it is</p></div>
+        <div class="ds-buttons__cell"><button class="btn btn--quiet ds-hover" type="button">Clear the search</button><p class="ds-note">Pointer over it</p></div>
+        <div class="ds-buttons__cell"><button class="btn btn--quiet ds-press" type="button">Clear the search</button><p class="ds-note">Pressed</p></div>
+        <div class="ds-buttons__cell"><button class="btn btn--quiet ds-focus" type="button">Clear the search</button><p class="ds-note">Keyboard focus</p></div>
+        <div class="ds-buttons__cell"><button class="btn btn--quiet" type="button" disabled>Clear the search</button><p class="ds-note">Not available</p></div>
+      </div>
+    </div>
+    
+    <div class="ds-buttons surface-dark">
+      <div class="ds-buttons__row">
+        <p class="ds-note"><code>.btn--primary</code></p>
+        <div class="ds-buttons__cell"><button class="btn btn--primary" type="button">Reserve a table</button><p class="ds-note">As it is</p></div>
+        <div class="ds-buttons__cell"><button class="btn btn--primary ds-hover" type="button">Reserve a table</button><p class="ds-note">Pointer over it</p></div>
+        <div class="ds-buttons__cell"><button class="btn btn--primary ds-press" type="button">Reserve a table</button><p class="ds-note">Pressed</p></div>
+        <div class="ds-buttons__cell"><button class="btn btn--primary ds-focus" type="button">Reserve a table</button><p class="ds-note">Keyboard focus</p></div>
+        <div class="ds-buttons__cell"><button class="btn btn--primary" type="button" disabled>Reserve a table</button><p class="ds-note">Not available</p></div>
+      </div>
+      <div class="ds-buttons__row">
+        <p class="ds-note"><code>.btn--ghost</code></p>
+        <div class="ds-buttons__cell"><button class="btn btn--ghost" type="button">See the menu</button><p class="ds-note">As it is</p></div>
+        <div class="ds-buttons__cell"><button class="btn btn--ghost ds-hover" type="button">See the menu</button><p class="ds-note">Pointer over it</p></div>
+        <div class="ds-buttons__cell"><button class="btn btn--ghost ds-press" type="button">See the menu</button><p class="ds-note">Pressed</p></div>
+        <div class="ds-buttons__cell"><button class="btn btn--ghost ds-focus" type="button">See the menu</button><p class="ds-note">Keyboard focus</p></div>
+        <div class="ds-buttons__cell"><button class="btn btn--ghost" type="button" disabled>See the menu</button><p class="ds-note">Not available</p></div>
+      </div>
+      <div class="ds-buttons__row">
+        <p class="ds-note"><code>.btn--quiet</code></p>
+        <div class="ds-buttons__cell"><button class="btn btn--quiet" type="button">Clear the search</button><p class="ds-note">As it is</p></div>
+        <div class="ds-buttons__cell"><button class="btn btn--quiet ds-hover" type="button">Clear the search</button><p class="ds-note">Pointer over it</p></div>
+        <div class="ds-buttons__cell"><button class="btn btn--quiet ds-press" type="button">Clear the search</button><p class="ds-note">Pressed</p></div>
+        <div class="ds-buttons__cell"><button class="btn btn--quiet ds-focus" type="button">Clear the search</button><p class="ds-note">Keyboard focus</p></div>
+        <div class="ds-buttons__cell"><button class="btn btn--quiet" type="button" disabled>Clear the search</button><p class="ds-note">Not available</p></div>
+      </div>
+    </div>
+    <h3 class="ds-sub">Large, and with an icon</h3>
+    <div class="ds-row">
+      <button class="btn btn--primary btn--lg" type="button">Reserve a table</button>
+      <button class="btn btn--primary btn--lg" type="button"><svg class="icon icon--whatsapp" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>Reserve on WhatsApp</button>
+      <button class="btn btn--ghost btn--lg" type="button">See the menu</button>
+    </div>
+  </div>
+</section>
+
+<section class="section ds-section" id="ds-cards" aria-labelledby="ds-cards-title">
+  <div class="container">
+    <div class="section-head">
+  <h2 class="section-head__title" id="ds-cards-title">Cards</h2>
+  <p class="section-head__lede">The plate is the picture. The card around it stays out of the way.</p>
+</div>
+    <h3 class="ds-sub">Dish card</h3>
+    <div class="dish-grid"><article class="card dish-card" data-dish="picanha">
+  <div class="dish-card__media"><img src="../img/dishes/picanha.webp" width="519" height="505" alt="" loading="lazy" decoding="async"></div>
+  <div class="dish-card__body">
+    <h4 class="dish-card__name" lang="pt">Picanha Brasileira</h4>
+    <p class="dish-card__text">300g of picanha, fried banana, crisps, white rice and sautéed kale.</p>
+    <p class="price">1300 MZN</p>
+  </div>
+</article><article class="card dish-card" data-dish="camarao">
+  <div class="dish-card__media"><img src="../img/dishes/camarao.webp" width="560" height="560" alt="" loading="lazy" decoding="async"></div>
+  <div class="dish-card__body">
+    <h4 class="dish-card__name" lang="pt">Camarão Grelhado</h4>
+    <p class="dish-card__text">Grilled prawns with fries, salad and butter sauce.</p>
+    <p class="price">Priced per kg</p>
+  </div>
+</article><article class="card dish-card" data-dish="tacos-frango">
+  <div class="dish-card__media"><img src="../img/dishes/tacos-frango.webp" width="560" height="333" alt="" loading="lazy" decoding="async"></div>
+  <div class="dish-card__body">
+    <h4 class="dish-card__name" lang="pt">Tacos de Frango</h4>
+    <p class="dish-card__text">4 toasted apa flatbreads with tomato, onion, pepper, mozzarella and plain yoghurt.</p>
+    <p class="price">480 MZN</p>
+  </div>
+</article><article class="card dish-card" data-dish="rustica">
+  <div class="dish-card__media"><img src="../img/dishes/rustica.webp" width="560" height="549" alt="" loading="lazy" decoding="async"></div>
+  <div class="dish-card__body">
+    <h4 class="dish-card__name" lang="pt">Rústica</h4>
+    <p class="dish-card__text">Chicken, beef and mozzarella.</p>
+    <p class="price">850 MZN</p>
+  </div>
+</article>
+    </div>
+    <h3 class="ds-sub">Dish card on a menu field</h3>
+    <div class="dish-grid"><article data-category="meat" class="card dish-card" data-dish="ribeye">
+  <div class="dish-card__media"><img src="../img/dishes/ribeye.webp" width="535" height="560" alt="" loading="lazy" decoding="async"></div>
+  <div class="dish-card__body">
+    <h4 class="dish-card__name" lang="pt">Ribeye</h4>
+    <p class="dish-card__text">Served with fries and salad.</p>
+    <p class="price">1550 MZN</p>
+  </div>
+</article><article data-category="seafood" class="card dish-card" data-dish="salmao">
+  <div class="dish-card__media"><img src="../img/dishes/salmao.webp" width="560" height="560" alt="" loading="lazy" decoding="async"></div>
+  <div class="dish-card__body">
+    <h4 class="dish-card__name" lang="pt">Filete de Salmão</h4>
+    <p class="dish-card__text">Grilled salmon fillet, sweet potato purée and sautéed vegetables.</p>
+    <p class="price">1495 MZN</p>
+  </div>
+</article><article data-category="pasta-pizza" class="card dish-card" data-dish="margherita">
+  <div class="dish-card__media"><img src="../img/dishes/margherita.webp" width="560" height="560" alt="" loading="lazy" decoding="async"></div>
+  <div class="dish-card__body">
+    <h4 class="dish-card__name" lang="pt">Margherita</h4>
+    <p class="dish-card__text">Mozzarella and oregano.</p>
+    <p class="price">650 MZN</p>
+  </div>
+</article><article data-category="tapas" class="card dish-card" data-dish="chamussas">
+  <div class="dish-card__media"><img src="../img/dishes/chamussas.webp" width="560" height="192" alt="" loading="lazy" decoding="async"></div>
+  <div class="dish-card__body">
+    <h4 class="dish-card__name" lang="pt">Chamussas</h4>
+    <p class="dish-card__text">4 samosas, fish or chicken.</p>
+    <p class="price">350 MZN</p>
+  </div>
+</article>
+    </div>
+    <h3 class="ds-sub">Category card</h3>
+    <div class="ds-pairs">
+      <article class="category-card" data-category="meat">
+        <div class="category-card__media"><img src="../film/meat.webp" alt="" loading="lazy" decoding="async"></div>
+        <div class="category-card__body">
+          <h4 class="category-card__name">Meat</h4>
+          <p class="category-card__text">Steaks, skewers, pork and chicken, mixed boards, and four salads.</p>
+        </div>
+      </article>
+      <article class="category-card" data-category="bar">
+        <div class="category-card__media"><img src="../film/bar.webp" alt="" loading="lazy" decoding="async"></div>
+        <div class="category-card__body">
+          <h4 class="category-card__name">Bar</h4>
+          <p class="category-card__text">Cocktails, draught beer, wine and whisky, with alcohol-free mixes, juice and coffee.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section--white ds-section" id="ds-prices" aria-labelledby="ds-prices-title">
+  <div class="container">
+    <div class="section-head">
+  <h2 class="section-head__title" id="ds-prices-title">Price list</h2>
+  <p class="section-head__lede">For dishes without a photograph. The Portuguese name is the one printed on the menu.</p>
+</div>
+    <ul class="price-list ds-narrow"><li class="price-row" data-dish="camarao-alhinho">
+  <span class="price-row__name" lang="pt">Camarão Alhinho</span>
+  <span class="price-row__text">Prawns in garlic, butter and lemon sauce.</span>
+  <span class="price-row__price">595 MZN</span>
+</li><li class="price-row" data-dish="hamburguer-a-mr-faife">
+  <span class="price-row__name" lang="pt">Hambúrguer à Mr. Faife</span>
+  <span class="price-row__text">200g double burger with bacon, caramelised onion, cheese, lettuce and pink sauce.</span>
+  <span class="price-row__price">650 MZN</span>
+</li><li class="price-row" data-dish="prego-no-pao">
+  <span class="price-row__name" lang="pt">Prego no Pão</span>
+  <span class="price-row__text">Rump steak in bread with special sauce, served with fries.</span>
+  <span class="price-row__price">495 MZN</span>
+</li><li class="price-row" data-dish="bifana-de-porco">
+  <span class="price-row__name" lang="pt">Bifana de Porco</span>
+  <span class="price-row__text">Thin pork steaks in bread with garlic, olive oil and white wine, served with fries.</span>
+  <span class="price-row__price">395 MZN</span>
+</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section ds-section" id="ds-form" aria-labelledby="ds-form-title">
+  <div class="container">
+    <div class="section-head">
+  <h2 class="section-head__title" id="ds-form-title">Form</h2>
+  <p class="section-head__lede">The label stays above the field. An error says what to do, in words as well as colour.</p>
+</div>
+    <div class="form ds-narrow" role="group" aria-labelledby="ds-form-title">
+      <div class="form__row">
+      <div class="field">
+        <label class="field__label" for="ds-name">Your name</label>
+        <input class="field__input" id="ds-name" type="text" autocomplete="off" aria-describedby="ds-name-hint">
+        <p class="field__hint" id="ds-name-hint">The table will be under this name.</p>
+      </div>
+      <div class="field">
+        <label class="field__label" for="ds-date">Day</label>
+        <input class="field__input" id="ds-date" type="date" value="2027-01-04" aria-invalid="true" aria-describedby="ds-date-error ds-date-hint">
+        <p class="field__hint" id="ds-date-hint">We are closed on Mondays.</p>
+        <p class="field__error" id="ds-date-error">We are closed on Mondays. Choose a day from Tuesday to Sunday.</p>
+      </div>
+      </div>
+      <div class="form__row">
+      <div class="field">
+        <label class="field__label" for="ds-time">Time</label>
+        <select class="field__input" id="ds-time" aria-describedby="ds-time-hint"><option>Choose a time</option><option>19:00</option><option>19:30</option></select>
+        <p class="field__hint" id="ds-time-hint">Choose a day to see its opening hours.</p>
+      </div>
+      <div class="field">
+        <label class="field__label" for="ds-guests">Number of guests</label>
+        <div class="stepper"><button type="button" aria-label="One guest fewer"><svg class="icon icon--minus" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/></svg></button><input id="ds-guests" type="number" min="1" max="20" value="4" inputmode="numeric" aria-describedby="ds-guests-hint"><button type="button" aria-label="One guest more"><svg class="icon icon--plus" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg></button></div>
+        <p class="field__hint" id="ds-guests-hint">Count children too.</p>
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--white ds-section" id="ds-parts" aria-labelledby="ds-parts-title">
+  <div class="container">
+    <div class="section-head">
+  <h2 class="section-head__title" id="ds-parts-title">Chips, status and logo</h2>
+  <p class="section-head__lede">You press a chip and you read a status. The ember dot always means here, or now.</p>
+</div>
+    <div class="ds-row">
+      <button class="chip" type="button" aria-pressed="true">Everything</button>
+      <button class="chip" type="button" aria-pressed="false">Tapas</button>
+      <button class="chip" type="button" aria-pressed="false">Seafood</button>
+    </div>
+    <div class="ds-row">
+      <p class="open-status is-open">Open now until 22:00</p>
+      <p class="open-status">Closed now, opens today at 10:00</p>
+    </div>
+    <div class="ds-logos">
+      <div class="surface-white"><span class="logo" aria-hidden="true"></span></div>
+      <div class="surface-dark"><span class="logo" aria-hidden="true"></span></div>
+      <div class="surface-field" data-category="meat"><span class="logo" aria-hidden="true"></span></div>
+      <div class="surface-field" data-category="seafood"><span class="logo" aria-hidden="true"></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section ds-section" id="ds-motion" aria-labelledby="ds-motion-title">
+  <div class="container">
+    <div class="section-head">
+  <h2 class="section-head__title" id="ds-motion-title">Motion</h2>
+  <p class="section-head__lede">Only position and opacity move. Everything can be reversed halfway, and nothing moves if you have asked your device for less motion.</p>
+</div>
+    <div class="ds-motion">
+      <label class="btn btn--ghost ds-motion__switch"><input class="visually-hidden" type="checkbox">Slide the pizzas</label>
+      <div class="ds-track" style="--ease:var(--ease-spring)">
+        <img src="../img/dishes/margherita.webp" width="560" height="560" alt="" loading="lazy" decoding="async">
+        <p class="ds-note"><code>--ease-spring</code>. Comes to rest without passing its mark. For things that move by themselves.</p>
+      </div>
+      <div class="ds-track" style="--ease:var(--ease-spring-loose)">
+        <img src="../img/dishes/mexicana.webp" width="541" height="560" alt="" loading="lazy" decoding="async">
+        <p class="ds-note"><code>--ease-spring-loose</code>. Passes its mark by a hair. For things you have just pressed.</p>
+      </div>
+      <div class="ds-track" style="--ease:var(--ease-in-out)">
+        <img src="../img/dishes/rustica.webp" width="560" height="549" alt="" loading="lazy" decoding="async">
+        <p class="ds-note"><code>--ease-in-out</code>. Even at both ends. For the dot in the scroll cue.</p>
+      </div>
+    </div>
+    <h3 class="ds-sub">Press and hold</h3>
+    <p class="ds-note ds-narrow">The button shrinks to 97% at once, and springs back when you let go.</p>
+    <div class="ds-row"><button class="btn btn--primary btn--lg" type="button">Press and hold</button></div>
+    <h3 class="ds-sub">Durations</h3>
+    <ul class="price-list ds-narrow">
+      <li class="price-row"><code class="price-row__name">--dur-press</code><span class="price-row__text">The press itself. It starts when the finger lands.</span><span class="price-row__price">100 ms</span></li>
+      <li class="price-row"><code class="price-row__name">--dur-fast</code><span class="price-row__text">Colour changes under the pointer.</span><span class="price-row__price">160 ms</span></li>
+      <li class="price-row"><code class="price-row__name">--dur-base</code><span class="price-row__text">The header and the menu sheet.</span><span class="price-row__price">260 ms</span></li>
+      <li class="price-row"><code class="price-row__name">--dur-spring</code><span class="price-row__text">The time both springs need to settle.</span><span class="price-row__price">540 ms</span></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__top">
+      <a class="site-footer__logo" href="../" aria-label="Mr. Faife, home page"><span class="logo" aria-hidden="true"></span></a>
+      <p class="site-footer__line">Grill and tapas in Fomento, Matola.</p>
+      <a class="btn btn--primary" href="../#reserve">Reserve a table</a>
+    </div>
+    <div class="site-footer__cols">
+      <nav class="site-footer__col" aria-labelledby="footer-menu">
+        <h2 class="site-footer__title" id="footer-menu">Menu</h2>
+        <ul class="site-footer__list">
+        <li><a href="../menu/tapas/">Tapas</a></li>
+        <li><a href="../menu/pasta-pizza/">Pasta and pizza</a></li>
+        <li><a href="../menu/meat/">Meat</a></li>
+        <li><a href="../menu/seafood/">Seafood</a></li>
+        <li><a href="../menu/desserts/">Desserts</a></li>
+        <li><a href="../menu/bar/">Bar</a></li>
+      </ul>
+      </nav>
+    <div class="site-footer__col">
+      <h2 class="site-footer__title">Opening hours</h2>
+      <dl class="hours">
+  <div class="hours__row"><dt>Tuesday to Thursday</dt><dd>10:00 to 22:00</dd></div>
+  <div class="hours__row"><dt>Friday to Sunday</dt><dd>10:00 to 02:00</dd></div>
+  <div class="hours__row"><dt>Monday</dt><dd>Closed</dd></div>
+</dl>
+      <p class="open-status" data-open-status>Open from 10:00, Tuesday to Sunday</p>
+    </div>
+    <div class="site-footer__col">
+      <h2 class="site-footer__title">Contact</h2>
+      <address>Av. Patrice Lumumba<br>Fomento, Matola<br>Mozambique</address>
+      <ul class="site-footer__list">
+        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Mr.%20Faife%20Grill%20%26%20Tapas%2C%20Av.%20Patrice%20Lumumba%2C%20Fomento%2C%20Matola%2C%20Mozambique" target="_blank" rel="noopener"><svg class="icon icon--pin" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21.5s7-6.2 7-11.7a7 7 0 1 0-14 0c0 5.5 7 11.7 7 11.7Z"/><circle cx="12" cy="9.7" r="2.5"/></svg><span>Open in Google Maps<span class="visually-hidden"> (opens in a new tab)</span></span></a></li>
+        <li><a href="https://wa.me/258861887788" target="_blank" rel="noopener"><svg class="icon icon--whatsapp" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg><span>Message us on WhatsApp<span class="visually-hidden"> (opens in a new tab)</span></span></a></li>
+        <li><a href="tel:+258861887788"><svg class="icon icon--phone" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.2 3.5H5.3a1.8 1.8 0 0 0-1.8 2C4.3 13.4 10.6 19.7 18.5 20.5a1.8 1.8 0 0 0 2-1.8v-2.9l-4.4-1.9-1.9 2.3a13 13 0 0 1-6.4-6.4l2.3-1.9Z"/></svg><span>Call +258 86 188 7788</span></a></li>
+      </ul>
+    </div>
+    <div class="site-footer__col">
+      <h2 class="site-footer__title">Follow</h2>
+      <p>Tag us in your photos: @mr.faife_restaurante</p>
+      <ul class="site-footer__list">
+        <li><a href="https://www.instagram.com/mr.faife_restaurante" target="_blank" rel="noopener"><svg class="icon icon--instagram" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg><span>Instagram<span class="visually-hidden"> (opens in a new tab)</span></span></a></li>
+        <li><a href="https://www.tiktok.com/@mr.faife_restaurante" target="_blank" rel="noopener"><svg class="icon icon--tiktok" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg><span>TikTok<span class="visually-hidden"> (opens in a new tab)</span></span></a></li>
+      </ul>
+    </div>
+    </div>
+    <div class="site-footer__base">
+      <p>© Mr. Faife</p>
+      <a href="#top">Back to the top</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

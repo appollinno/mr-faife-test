@@ -1,0 +1,15 @@
+{
+  "name": "Mr. Faife",
+  "short_name": "Mr. Faife",
+  "description": "Grill and tapas restaurant in Fomento, Matola, Mozambique.",
+  "lang": "en-GB",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#1d1b1a",
+  "theme_color": "#1d1b1a",
+  "icons": [
+    { "src": "favicon.svg", "type": "image/svg+xml", "sizes": "any" },
+    { "src": "apple-touch-icon.png", "type": "image/png", "sizes": "180x180" }
+  ]
+}
